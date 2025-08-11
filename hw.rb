@@ -1,3 +1,5 @@
 #!/usr/bin/env ruby
 
-puts "Hello world"
+name="Joseph"
+
+puts "Hello #{name}"
